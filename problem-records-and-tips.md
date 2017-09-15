@@ -18,4 +18,25 @@
 [I 19:02:04.177 NotebookApp] Accepting one-time-token-authenticated connection from ::1
 
 
+3. misc.imread can't be found because PIL(python image library) not installed?
+---------------------------------------------------------------------------
+AttributeError                            Traceback (most recent call last)
+<ipython-input-9-26bca38ce7c5> in <module>()
+      1 from skimage import data
+      2 
+----> 3 photo_data = misc.imread('./wifire/sd-3layers.jpg')
+      4 
+      5 type(photo_data)
+
+AttributeError: module 'scipy.misc' has no attribute 'imread'
+
+
+> the problem is fixed by **pip3 install pillow**, and restart kernel in notebook
+
+
+
+
+
+
+
 
